@@ -1,913 +1,1345 @@
 <!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Krishna Nandan Jha — Full Stack Developer Portfolio showcasing skills, certifications, experience, and projects."
+    />
+    <meta name="theme-color" content="#07070a" />
+    <title>Krishna Nandan Jha — Full Stack Developer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
 
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description"
-    content="Krishna Nandan Jha — Full Stack Developer Portfolio showcasing skills, certifications, experience, and projects." />
-  <title>Krishna Nandan Jha — Full Stack Developer Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=BBH+Hegarty&family=Libre+Baskerville:ital@0;1&display=swap"
-    rel="stylesheet" />
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
-    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
-  <link rel="stylesheet" href="style.css" />
-</head>
+  <body>
+    <!-- Skip link for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
 
-<body class="bg-dark text-white">
-  <header class="topbar">
-    <a class="brand" href="#home" aria-label="Go to home section">
-      <span>
+    <header class="topbar" role="banner">
+      <a class="brand" href="#home" aria-label="Go to home section">
         <img class="brand-mark" src="images/profile.png" alt="Profile Picture" />
-      </span>
-      <span class="brand-name">Krishna Nandan Jha</span>
-    </a>
-    <div class="nav-menu">
-      <input type="checkbox" id="nav-toggle" class="nav-check" aria-hidden="true" />
-      <label class="nav-toggle" for="nav-toggle" aria-label="Toggle navigation menu">
-        <span></span>
-        <span></span>
-        <span></span>
-      </label>
-      <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="home" class="intro container reveal-on-scroll">
-    <div class="hero-panel reveal-on-scroll">
-      <div class="intro-row">
-        <div class="intro-text">
-          <p class="eyebrow">Hello, I’m Krishna Nandan Jha</p>
-          <h1 class="developer">Full Stack Developer</h1>
-          <p class="hero-summary">
-            I build clean, responsive web apps with modern UI, reliable APIs,
-            thoughtful database design and OAuth 2.0 Integration. I like
-            turning ideas into products that feel polished and easy to use.
-          </p>
-
-          <div class="skill-cloud" aria-label="Core skills">
-            <span class="skill-pill">HTML</span>
-            <span class="skill-pill">CSS</span>
-            <span class="skill-pill">JavaScript</span>
-            <span class="skill-pill">React.Js</span>
-            <span class="skill-pill">Node.js</span>
-            <span class="skill-pill">Express</span>
-            <span class="skill-pill">MongoDB</span>
-            <span class="skill-pill">PostgreSQL</span>
-            <span class="skill-pill">OAuth 2.0 Integration</span>
-          </div>
-
-          <div class="hero-actions">
-            <a class="button" href="#projects">View Projects</a>
-            <a class="button button-secondary" href="Krishna Nandan Jha - Resume.pdf" target="_blank">Review Resume</a>
-          </div>
-
-          <div class="hero-stats" aria-label="Portfolio highlights">
-            <div class="stat-card">
-              <strong>3+</strong>
-              <span>Live Projects</span>
-            </div>
-            <div class="stat-card">
-              <strong>12+</strong>
-              <span>Technologies</span>
-            </div>
-            <div class="stat-card">
-              <strong>Full Stack</strong>
-              <span>Design to Deployment</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="intro-media">
-          <div class="hero-card">
-            <div class="hero-window">
-              <span></span>
-              <span></span>
-              <span></span>
-              <small>krishna.dev</small>
-            </div>
-            <div class="hero-portrait">
-              <img id="img" src="images/Photo2.jpg" alt="Profile Picture" width="200" />
-            </div>
-            <div class="hero-code">
-              <p><span>role</span> = "Full Stack Developer"</p>
-              <p><span>focus</span> = "Clean UI + Reliable Backend"</p>
-              <p>
-                <span>stack</span> = ["React.Js","JavaScript", "Express.Js",
-                "MongoDB", "PostgreSQL", "OAuth 2.0 Integration"]
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </main>
-  <section id="about" class="about reveal-on-scroll">
-    <h2 class="about_me">About Me</h2>
-    <hr />
-    <div class="section-about content-card container">
-      <p class="p">
-        Hi, I'm <strong>Krishna Jha</strong>, a B.Tech Computer Science
-        student and aspiring <strong>Full-Stack Developer</strong> passionate
-        about building scalable web applications and AI-powered solutions that
-        solve real-world problems. I enjoy transforming ideas into intuitive,
-        production-ready products by combining modern frontend technologies,
-        robust backend architecture, and efficient database design.
-      </p>
-
-      <ul class="p">
-        <li>
-          Developed full-stack applications with React, Node.js, Express.js,
-          MongoDB, and PostgreSQL, focusing on clean architecture and RESTful
-          APIs.
-        </li>
-
-        <li>
-          Experienced in integrating AI services such as Google Gemini,
-          implementing authentication, file uploads, geolocation, interactive
-          maps, and responsive user interfaces.
-        </li>
-
-        <li>
-          Strong foundation in Data Structures & Algorithms and continuously
-          improving problem-solving skills through projects and coding
-          challenges.
-        </li>
-
-        <li>
-          Passionate about writing clean, maintainable code and continuously
-          learning modern technologies to build impactful software.
-        </li>
-      </ul>
-
-      <p class="p">
-        Currently seeking <strong>Software Development Engineer (SDE)</strong>
-        internships and opportunities where I can contribute, learn from
-        experienced engineers, and grow as a full-stack developer.
-      </p>
-
-      <p class="p">
-        Feel free to reach out at
-        <a href="mailto:krishnajha7033@gmail.com">
-          krishnajha7033@gmail.com
-        </a>
-        or explore my <a href="Krishna Nandan Jha - Resume.pdf" target="_blank">Resume</a>.
-      </p>
-    </div>
-  </section>
-  <div id="projects" class="experience-section reveal-on-scroll">
-    <p class="Experience">Projects</p>
-    <hr />
-    <br />
-    <div class="container px-4 py-2">
-      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
-        <div class="col">
-          <div class="project-card">
-            <div class="project-header">
-              <img src="images/community-hero.png" alt="Pictura theme" class="project-image" />
-            </div>
-            <div class="project-content">
-              <h4 class="project-title">Community Hero - AI Civic Action</h4>
-              <div class="tech-badges">
-                <span class="tech-badge">React.Js</span>
-                <span class="tech-badge">Node.js</span>
-                <span class="tech-badge">Express.js</span>
-                <span class="tech-badge">MongoDB</span>
-                <span class="tech-badge">OAuth </span>
-                <span class="tech-badge">Google Gemini AI</span>
-                <span class="tech-badge">Leaflet (OpenStreetMap)</span>
-                <span class="tech-badge">Framer Motion</span>
-              </div>
-              <ul class="project-points">
-                <li>
-                  Built <strong>Community Hero</strong>, a full-stack
-                  AI-powered civic issue reporting platform using React,
-                  Node.js, Express.js, and MongoDB.
-                </li>
-
-                <li>
-                  Integrated <strong>Google Gemini AI</strong> to automate
-                  issue categorization, severity assessment, and department
-                  recommendation, reducing manual effort.
-                </li>
-
-                <li>
-                  Developed secure REST APIs with role-based admin
-                  authorization for report management, status updates, and
-                  issue resolution.
-                </li>
-
-                <li>
-                  Implemented geolocation and interactive mapping using
-                  <strong>Leaflet</strong> and
-                  <strong>OpenStreetMap</strong> for real-time issue
-                  visualization.
-                </li>
-
-                <!-- <li>
-                    Enabled image upload, AI-powered analysis, GPS/location
-                    search, and an AI assistant to improve the reporting
-                    experience.
-                  </li>
-
-                  <li>
-                    Designed a fully responsive, modern interface with React,
-                    Tailwind CSS, and Framer Motion, and deployed the
-                    application for public access.
-                  </li> -->
-              </ul>
-              <a href="https://community-hero-india.onrender.com" class="project-link" target="_blank" rel="noopener noreferrer">View Project →</a>
-               <a href="https://github.com/krishna-7033/Community-Hero-India" class="project-link" target="_blank" rel="noopener noreferrer">View Code →</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="col">
-          <div class="project-card">
-            <div class="project-header">
-              <img src="images/pictura.png" alt="Pictura theme" class="project-image" />
-            </div>
-            <div class="project-content">
-              <h4 class="project-title">
-                Pictura – Social Media Web Platform
-              </h4>
-              <div class="tech-badges">
-                <span class="tech-badge">React.Js</span>
-                <span class="tech-badge">Node.js</span>
-                <span class="tech-badge">Express.js</span>
-                <span class="tech-badge">MongoDB</span>
-                <span class="tech-badge">OAuth 2.0</span>
-                <span class="tech-badge">HTML</span>
-                <span class="tech-badge">CSS</span>
-                <span class="tech-badge">JavaScript</span>
-              </div>
-              <ul class="project-points">
-                <li>
-                  Built a full-stack social media platform allowing users to
-                  create accounts, upload posts, and interact with others.
-                </li>
-                <li>
-                  Implemented authentication, user profiles, and dynamic
-                  content rendering using backend APIs.
-                </li>
-                <li>
-                  Integrated OAuth 2.0 authentication flow to support secure
-                  third-party sign-in and account access.
-                </li>
-                <li>
-                  Integrated MongoDB for efficient data storage including user
-                  data, posts, and interactions.
-                </li>
-                <li>
-                  Designed and developed a responsive UI focused on smooth
-                  user experience and modern layout.
-                </li>
-                <li>
-                  Deployed the application on cloud infrastructure ensuring
-                  accessibility and scalability.
-                </li>
-              </ul>
-              <a href="https://pictura-social.vercel.app" class="project-link">View Project →</a>
-              <a href="https://github.com/krishna-7033/Pictura-social" class="project-link">View Code →</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="col">
-          <div class="project-card">
-            <div class="project-header">
-              <img src="images/nischay.png" alt="Nischay theme" class="project-image" />
-            </div>
-            <div class="project-content">
-              <h4 class="project-title">
-                Nischay Partners & Associates — a CA & Freelancer Project
-              </h4>
-              <div class="tech-badges">
-                <span class="tech-badge">Node.js</span>
-                <span class="tech-badge">Express.js</span>
-                <span class="tech-badge">HTML</span>
-                <span class="tech-badge">CSS</span>
-                <span class="tech-badge">JavaScript</span>
-              </div>
-              <ul class="project-points">
-                <li>
-                  Developed a responsive website for a CA and business
-                  compliance firm, enhancing their online presence.
-                </li>
-                <li>
-                  Implemented a content management system allowing easy
-                  updates to firm information and services.
-                </li>
-                <li>
-                  Designed and developed a user-friendly interface with modern
-                  aesthetics and seamless navigation.
-                </li>
-                <li>
-                  Designed and developed a responsive UI focused on smooth
-                  user experience and modern layout.
-                </li>
-                <li>
-                  Deployed the application on cloud infrastructure ensuring
-                  accessibility and scalability.
-                </li>
-              </ul>
-              <a href="https://nischaypartners.in" class="project-link" target="_blank" rel="noopener noreferrer">View Project →</a>
-            </div>
-          </div>
-        </div>
-        <div class="col">
-          <div class="project-card">
-            <div class="project-header">
-              <img src="images/SIH_WEB.png" alt="SIH_Web theme" class="project-image" />
-            </div>
-            <div class="project-content">
-              <h4 class="project-title">
-                Disaster Management Website (SIH Project)
-              </h4>
-              <div class="tech-badges">
-                <span class="tech-badge">HTML</span>
-                <span class="tech-badge">CSS</span>
-              </div>
-              <ul class="project-points">
-                <li>
-                  Developed a web platform to help authorities and citizens
-                  respond efficiently during disasters.
-                </li>
-                <li>
-                  Added features like emergency contact info, resource
-                  mapping, and quick-access disaster guidelines.
-                </li>
-                <li>
-                  Designed the UI, created pages for safety tips, and built
-                  the frontend structure.
-                </li>
-                <li>
-                  Collaborated with a team during SIH to present a working
-                  prototype within the deadline.
-                </li>
-              </ul>
-              <a href="https://krishna-7033.github.io/Disaster-Ready-EDU-Smart-Disaster-Preparedness-Response-Education-System/"
-                class="project-link" target="_blank" rel="noopener noreferrer">View Project →</a>
-              <a href="https://github.com/krishna-7033/Disaster-Ready-EDU-Smart-Disaster-Preparedness-Response-Education-System/"
-                class="project-link" target="_blank" rel="noopener noreferrer">View Code →</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div id="skills" class="section-skills reveal-on-scroll">
-    <p class="Experience">Skills</p>
-    <hr />
-    <br />
-    <div class="container px-4 py-2">
-      <!-- Languages Section -->
-      <div class="skills-category">
-        <h4 class="category-title">Languages</h4>
-        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3 py-2">
-          <div class="col">
-            <div class="skill-card">
-              <div class="skill-header">
-                <h5 class="skill-name">C</h5>
-                <span class="skill-level">Intermediate</span>
-              </div>
-              <div class="progress" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
-                <div class="progress-bar" style="width: 75%"></div>
-              </div>
-              <p class="skill-desc">
-                Data structures, algorithms, competitive programming
-              </p>
-            </div>
-          </div>
-          <div class="col">
-            <div class="skill-card">
-              <div class="skill-header">
-                <h5 class="skill-name">C++ (OOP)</h5>
-                <span class="skill-level">Intermediate</span>
-              </div>
-              <div class="progress" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
-                <div class="progress-bar" style="width: 75%"></div>
-              </div>
-              <p class="skill-desc">
-                Object-oriented programming, design patterns
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Frontend Section -->
-      <div class="skills-category">
-        <h4 class="category-title">Frontend</h4>
-        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3 py-2">
-          <div class="col">
-            <div class="skill-card">
-              <div class="skill-header">
-                <h5 class="skill-name">React.Js</h5>
-                <span class="skill-level">Intermediate</span>
-              </div>
-              <div class="progress" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
-                <div class="progress-bar" style="width: 75%"></div>
-              </div>
-              <p class="skill-desc">
-                Component-based architecture, state management, hooks
-              </p>
-            </div>
-          </div>
-          <div class="col">
-            <div class="skill-card">
-              <div class="skill-header">
-                <h5 class="skill-name">HTML</h5>
-                <span class="skill-level">Expert</span>
-              </div>
-              <div class="progress" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
-                <div class="progress-bar" style="width: 90%"></div>
-              </div>
-              <p class="skill-desc">Semantic markup, accessibility, forms</p>
-            </div>
-          </div>
-          <div class="col">
-            <div class="skill-card">
-              <div class="skill-header">
-                <h5 class="skill-name">CSS</h5>
-                <span class="skill-level">Advanced</span>
-              </div>
-              <div class="progress" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
-                <div class="progress-bar" style="width: 85%"></div>
-              </div>
-              <p class="skill-desc">
-                Flexbox, Grid, animations, responsive design
-              </p>
-            </div>
-          </div>
-          <div class="col">
-            <div class="skill-card">
-              <div class="skill-header">
-                <h5 class="skill-name">JavaScript</h5>
-                <span class="skill-level">Intermediate</span>
-              </div>
-              <div class="progress" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
-                <div class="progress-bar" style="width: 70%"></div>
-              </div>
-              <p class="skill-desc">DOM manipulation, ES6+, async/await</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Backend Section -->
-      <div class="skills-category">
-        <h4 class="category-title">Backend</h4>
-        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3 py-2">
-          <div class="col">
-            <div class="skill-card">
-              <div class="skill-header">
-                <h5 class="skill-name">Node.js</h5>
-                <span class="skill-level">Intermediate</span>
-              </div>
-              <div class="progress" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
-                <div class="progress-bar" style="width: 75%"></div>
-              </div>
-              <p class="skill-desc">
-                package management, environment configuration, and runtime
-                debugging.
-              </p>
-            </div>
-          </div>
-          <div class="col">
-            <div class="skill-card">
-              <div class="skill-header">
-                <h5 class="skill-name">Express.js</h5>
-                <span class="skill-level">Intermediate</span>
-              </div>
-              <div class="progress" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
-                <div class="progress-bar" style="width: 75%"></div>
-              </div>
-              <p class="skill-desc">
-                API development, routing, middleware, and backend debugging.
-              </p>
-            </div>
-          </div>
-          <div class="col">
-            <div class="skill-card">
-              <div class="skill-header">
-                <h5 class="skill-name">MongoDB</h5>
-                <span class="skill-level">Intermediate</span>
-              </div>
-              <div class="progress" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
-                <div class="progress-bar" style="width: 75%"></div>
-              </div>
-              <p class="skill-desc">
-                NoSQL collections, basic queries, and database integration.
-              </p>
-            </div>
-          </div>
-          <div class="col">
-            <div class="skill-card">
-              <div class="skill-header">
-                <h5 class="skill-name">EJS</h5>
-                <span class="skill-level">Beginner</span>
-              </div>
-              <div class="progress" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
-                <div class="progress-bar" style="width: 60%"></div>
-              </div>
-              <p class="skill-desc">
-                EJS templates, dynamic server-side rendering
-              </p>
-            </div>
-          </div>
-          <div class="col">
-            <div class="skill-card">
-              <div class="skill-header">
-                <h5 class="skill-name">REST API (CRUD, Authentication)</h5>
-                <span class="skill-level">Beginner</span>
-              </div>
-              <div class="progress" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
-                <div class="progress-bar" style="width: 60%"></div>
-              </div>
-              <p class="skill-desc">
-                HTTP methods, routing, request/response handling, JSON data,
-                database integration, and error handling
-              </p>
-            </div>
-          </div>
-          <div class="col">
-            <div class="skill-card">
-              <div class="skill-header">
-                <h5 class="skill-name">OAuth 2.0</h5>
-                <span class="skill-level">Intermediate</span>
-              </div>
-              <div class="progress" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
-                <div class="progress-bar" style="width: 75%"></div>
-              </div>
-              <p class="skill-desc">
-                Secure sign-in flows, third-party authentication, and token
-                based access control.
-              </p>
-            </div>
-          </div>
-          <div class="col">
-            <div class="skill-card">
-              <div class="skill-header">
-                <h5 class="skill-name">PostgreSQL</h5>
-                <span class="skill-level">Intermediate</span>
-              </div>
-              <div class="progress" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
-                <div class="progress-bar" style="width: 75%"></div>
-              </div>
-              <p class="skill-desc">
-                Relational database design, schema modeling, migrations, and
-                integration with backend services.
-              </p>
-            </div>
-          </div>
-          <div class="col">
-            <div class="skill-card">
-              <div class="skill-header">
-                <h5 class="skill-name">SQL</h5>
-                <span class="skill-level">Intermediate</span>
-              </div>
-              <div class="progress" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
-                <div class="progress-bar" style="width: 75%"></div>
-              </div>
-              <p class="skill-desc">
-                Writing queries, joins, transactions, indexing, and data
-                normalization.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="section-Education reveal-on-scroll">
-    <p class="Experience">Certifications</p>
-    <hr />
-    <br />
-    <div class="container px-4 py-2">
-      <div class="row row-cols-1 row-cols-md-2 g-4">
-        <div class="col">
-          <div class="cert-card">
-            <div class="cert-icon">🎓</div>
-
-            <h5 class="cert-title">
-              The Complete Full-Stack Web Development Bootcamp
-            </h5>
-
-            <p class="cert-subtitle">Certificate of Completion • Udemy</p>
-
-            <p class="cert-desc">
-              Successfully completed a comprehensive full-stack web
-              development bootcamp covering HTML, CSS, JavaScript, React.js,
-              Node.js, Express.js, MongoDB, REST APIs, authentication,
-              Git/GitHub, and deployment through hands-on projects.
-            </p>
-
-            <a href="https://www.udemy.com/certificate/UC-664fd187-7940-4fb8-8b03-a6f899e69171/ " target="_blank"
-              rel="noopener noreferrer" class="cert-link">
-              View Certificate →
-            </a>
-          </div>
-        </div>
-        <div class="col">
-          <div class="cert-card">
-            <div class="cert-icon">🚀</div>
-            <h5 class="cert-title">Vibe2Ship – India's Biggest Vibe Coding Hackathon</h5>
-            <p class="cert-subtitle">
-              Certificate of Participation
-            </p>
-            <p class="cert-desc">
-              Participated in a solo hackathon organized by Coding Ninjas in collaboration with Google for Developers,
-              showcasing problem-solving, rapid prototyping, and AI-assisted development skills.
-            </p>
-            <a href="images/Vibe2ship.pdf" target="_blank" rel="noopener noreferrer"
-              class="cert-link">
-              View Certificate →
-            </a>
-          </div>
-        </div>
-        <div class="col">
-          <div class="cert-card">
-            <div class="cert-icon">📜</div>
-            <h5 class="cert-title">Build with AI Agent Builder Camp</h5>
-            <p class="cert-subtitle">
-              Certificate of participation • GeeksforGeeks x Google for
-              Developers
-            </p>
-            <p class="cert-desc">
-              Certificate of participation awarded for successfully completing
-              the Build with AI Agent Builder Camp organized by GeeksforGeeks
-              in collaboration with Google for Developers.
-            </p>
-            <a href="https://media.geeksforgeeks.org/auth-certificates/1778437800/dcc4e357106d766cf3f929b4db4f3ac9.png"
-              target="_blank" rel="noopener noreferrer" class="cert-link">View Certificate →</a>
-          </div>
-        </div>
-        <div class="col">
-          <div class="cert-card">
-            <div class="cert-icon">🏆</div>
-            <h5 class="cert-title">Smart India Hackathon 2025</h5>
-            <p class="cert-subtitle">
-              Certificate of Appreciation/Participation
-            </p>
-            <p class="cert-desc">
-              Recognition for innovative solutions and collaborative
-              problem-solving in a national hackathon.
-            </p>
-            <a href="images/SIH.png" target="_blank" rel="noopener noreferrer" class="cert-link">
-              View Certificate →
-            </a>
-          </div>
-        </div>
-        <div class="col">
-          <div class="cert-card">
-            <div class="cert-icon">📜</div>
-            <h5 class="cert-title">C++ (OOP)</h5>
-            <p class="cert-subtitle">Certificate of Completion • Udemy</p>
-            <p class="cert-desc">
-              Comprehensive course covering object-oriented programming
-              concepts, design patterns, and advanced C++ features.
-            </p>
-            <a href="https://www.udemy.com/certificate/UC-c1635910-d628-4738-b3bf-edd115af367b/" target="_blank"
-              rel="noopener noreferrer" class="cert-link">View Certificate →</a>
-          </div>
-        </div>
-        <div class="col">
-          <div class="cert-card">
-            <div class="cert-icon">📜</div>
-            <h5 class="cert-title">MongoDB-overview</h5>
-            <p class="cert-subtitle">Certificate of Completion - MongoDB</p>
-            <p class="cert-desc">
-              MongoDB's approach to schema design and data access, and the
-              identification of MongoDB's built-in features for scalability,
-              high availability, and operational simplicity, making it a
-              powerful choice for modern applications.
-            </p>
-            <a href="images/mongoDB_overview.pdf" target="_blank" rel="noopener noreferrer" class="cert-link">View
-              Certificate →</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <br />
-  <div class="section-Education reveal-on-scroll">
-    <p class="Experience">Education</p>
-    <hr />
-    <br />
-    <div class="container px-4 py-2">
-      <div class="row row-cols-1 g-4">
-        <div class="col">
-          <div class="education-card">
-            <div class="edu-logo">
-              <img src="images/juit1.png" alt="JUIT Logo" />
-            </div>
-            <div class="edu-content">
-              <h4 class="edu-title">
-                Jaypee University of Information Technology
-              </h4>
-              <p class="edu-degree">B.Tech, Computer Science Engineering</p>
-              <p class="edu-duration">2025 – 2029</p>
-              <p class="edu-desc">
-                Pursuing a comprehensive degree in Computer Science with focus
-                on full-stack development, algorithms, and software
-                engineering principles.
-              </p>
-              <a href="https://www.juit.ac.in/" class="edu-link">Visit University</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <section id="contact" class="contact-section reveal-on-scroll">
-    <h2 class="about_me">Contact</h2>
-    <hr />
-    <br />
-    <div class="contact-grid container reveal-on-scroll">
-      <div class="contact-left">
-        <p class="contact-subtitle">Get in touch before I write another line of code!</p>
-        <p class="p">Have a project or want to collaborate? Send a message — I'll get back as soon as I can.</p>
-        <ul class="contact-links">
-          <li class="contact-link-item">
-            <a href="mailto:krishnajha7033@gmail.com" class="contact-link" target="_blank" rel="noopener noreferrer">
-              <span class="contact-link-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24">
-                  <path d="M4 6h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1Z"></path>
-                  <path d="m5 8 7 6 7-6"></path>
-                </svg>
-              </span>
-              <span class="contact-link-label">Gmail</span>
-            </a>
-          </li>
-          <li class="contact-link-item">
-            <a href="https://leetcode.com/u/krishnaNandanJha/" class="contact-link">
-              <span class="contact-link-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24">
-                  <path d="M8 5h8"></path>
-                  <path d="M7 9h10"></path>
-                  <path d="M9 13h6"></path>
-                  <path d="M10 17h4"></path>
-                  <path d="M12 3 4 7v10l8 4 8-4V7Z"></path>
-                </svg>
-              </span>
-              <span class="contact-link-label">LeetCode</span>
-            </a>
-          </li>
-          <li class="contact-link-item">
-            <a href="https://www.linkedin.com/in/krishna-nandan-jha/" class="contact-link">
-              <span class="contact-link-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24">
-                  <path d="M6 8a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"></path>
-                  <path d="M5 10h2v8H5z"></path>
-                  <path d="M10 10h2v1.2h.1c.3-.6 1.1-1.3 2.3-1.3 2.5 0 3.9 1.6 3.9 3.9V18h-2v-7.1c0-1.7-.1-3.9-2.4-3.9-2.4 0-2.8 1.9-2.8 3.8V18h-2z"></path>
-                </svg>
-              </span>
-              <span class="contact-link-label">LinkedIn</span>
-            </a>
-          </li>
-          <li class="contact-link-item">
-            <a href="https://github.com/krishna-7033" class="contact-link">
-              <span class="contact-link-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24">
-                  <path d="M9 19c-4.3 1.3-4.3-2.2-6-2.7"></path>
-                  <path d="M15 21v-3.2c0-1.1.3-1.8-1.1-2.4 3.7-.4 7.6-1.8 7.6-8.1A6.2 6.2 0 0 0 18 3.8a5.8 5.8 0 0 0-.1-1.2c-.2-.7-1.1-1.1-1.7-.8A8.1 8.1 0 0 0 14 4.4c-.5-.3-1.2-.5-2-.5s-1.4.2-2 .5C9.8 3.9 8.8 3.3 8.2 3.8a5.8 5.8 0 0 0-.1 1.2 6.2 6.2 0 0 0-3.5 3.8c0 6.3 3.9 7.7 7.6 8.1-.8.6-1 1.4-1 2.4V21"></path>
-                </svg>
-              </span>
-              <span class="contact-link-label">GitHub</span>
-            </a>
-          </li>
+        <span class="brand-name">Krishna Nandan Jha</span>
+      </a>
+      <nav class="nav-menu" aria-label="Primary navigation">
+        <button
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="nav-links"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="hamburger" aria-hidden="true"></span>
+        </button>
+        <ul id="nav-links" class="nav-links" role="list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
-      </div>
+      </nav>
+    </header>
 
-      <div class="contact-right section-contact content-card">
-        <form id="contact-form" class="contact-form" novalidate>
-        <div class="row g-3">
-          <div class="col-md-6">
-            <label for="cf-name" class="form-label">Name <span class="required">*</span></label>
-            <input type="text" id="cf-name" name="name" class="form-control" required />
+    <main id="main-content">
+      <!-- Hero Section -->
+      <section id="home" class="hero" aria-labelledby="hero-title">
+        <div class="hero-background" aria-hidden="true">
+          <div class="gradient-orb orb-1"></div>
+          <div class="gradient-orb orb-2"></div>
+          <div class="gradient-orb orb-3"></div>
+        </div>
+
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <p class="eyebrow" aria-hidden="true">Hello, I'm</p>
+            <h1 id="hero-title" class="hero-name">Krishna Nandan Jha</h1>
+            <h2 class="hero-role">Full Stack Developer</h2>
+            <p class="hero-summary">
+              I build clean, responsive web applications with modern UI,
+              reliable APIs, thoughtful database design, and OAuth 2.0
+              integration. I enjoy turning ideas into polished, user-friendly
+              products.
+            </p>
+
+            <div class="skill-cloud" aria-label="Core skills">
+              <span class="skill-pill">HTML</span>
+              <span class="skill-pill">CSS</span>
+              <span class="skill-pill">JavaScript</span>
+              <span class="skill-pill">React</span>
+              <span class="skill-pill">Node.js</span>
+              <span class="skill-pill">Express</span>
+              <span class="skill-pill">MongoDB</span>
+              <span class="skill-pill">PostgreSQL</span>
+              <span class="skill-pill">OAuth 2.0</span>
+            </div>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects">View Projects</a>
+              <a
+                class="btn btn-secondary"
+                href="Krishna Nandan Jha - Resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Review Resume</a
+              >
+            </div>
+
+            <div class="hero-stats" aria-label="Portfolio highlights">
+              <div class="stat-card">
+                <strong>3+</strong>
+                <span>Live Projects</span>
+              </div>
+              <div class="stat-card">
+                <strong>12+</strong>
+                <span>Technologies</span>
+              </div>
+              <div class="stat-card">
+                <strong>Full Stack</strong>
+                <span>Design to Deployment</span>
+              </div>
+            </div>
           </div>
 
-          <div class="col-md-6">
-            <label for="cf-email" class="form-label">Email <span class="required">*</span></label>
-            <input type="email" id="cf-email" name="email" class="form-control" required />
-            <small class="form-text text-muted">Temporary emails are also accepted, unless you wish to hear back 🙂</small>
-          </div>
-
-          <div class="col-12">
-            <label for="cf-subject" class="form-label">Subject</label>
-            <input type="text" id="cf-subject" name="subject" class="form-control" />
-          </div>
-
-          <div class="col-12">
-            <label for="cf-message" class="form-label">Message</label>
-            <textarea id="cf-message" name="message" class="form-control" rows="5" required></textarea>
-          </div>
-
-          <div class="col-12">
-            <button type="submit" class="button w-100" id="cf-submit">Submit</button>
-            <span id="cf-status" class="mx-2"></span>
+          <div class="hero-visual" aria-hidden="true">
+            <div class="hero-card">
+              <div class="hero-window">
+                <span></span>
+                <span></span>
+                <span></span>
+                <small>krishna.dev</small>
+              </div>
+              <div class="hero-portrait">
+                <img
+                  src="images/Photo2.jpg"
+                  alt=""
+                  width="400"
+                  height="400"
+                  loading="lazy"
+                />
+              </div>
+              <div class="hero-code">
+                <p>
+                  <span class="code-key">const</span>
+                  <span class="code-variable">role</span> =
+                  <span class="code-string">"Full Stack Developer"</span>
+                </p>
+                <p>
+                  <span class="code-key">const</span>
+                  <span class="code-variable">focus</span> =
+                  <span class="code-string">"Clean UI + Reliable Backend"</span>
+                </p>
+                <p>
+                  <span class="code-key">const</span>
+                  <span class="code-variable">stack</span> = [<span
+                    class="code-string"
+                    >"React"</span
+                  >, <span class="code-string">"Node.js"</span>,
+                  <span class="code-string">"Express"</span>,
+                  <span class="code-string">"MongoDB"</span>,
+                  <span class="code-string">"PostgreSQL"</span>,
+                  <span class="code-string">"OAuth 2.0"</span>]
+                </p>
+              </div>
+            </div>
           </div>
         </div>
-        </div>
-        </form>
-      </div>
-    </div>
-  </section>
 
-  <div id="footer" class="footer">
-    <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top">
-      <p class="col-md-4 mb-0 px-4">© 2026 Krishna, Inc</p>
-      <!-- <ul class="nav col-md-4 px-4 justify-content-end">
-        <li class="nav-item">
-          <a href="mailto:krishnajha7033@gmail.com" class="nav-link px-2">Gmail</a target="_blank">
-        </li>
-        <li class="nav-item">
-          <a href="https://leetcode.com/u/krishnaNandanJha/" class="nav-link px-2">Leetcode</a>
-        </li>
-        <li class="nav-item">
-          <a href="https://www.linkedin.com/in/krishna-nandan-jha/" class="nav-link px-2">LinkedIn</a>
-        </li>
-        <li class="nav-item">
-          <a href="https://github.com/krishna-7033" class="nav-link px-2">GitHub</a>
-        </li>
-      </ul> -->
+        <div class="scroll-indicator" aria-hidden="true">
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <path d="M12 5v14M19 12l-7 7-7-7" />
+          </svg>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="section about" aria-labelledby="about-title">
+        <div class="container">
+          <header class="section-header">
+            <h2 id="about-title" class="section-title">About Me</h2>
+            <div class="section-divider" aria-hidden="true"></div>
+          </header>
+
+          <div class="about-content">
+            <div class="about-text">
+              <p>
+                Hi, I'm <strong>Krishna Jha</strong>, a B.Tech Computer Science
+                student and aspiring
+                <strong>Full-Stack Developer</strong> passionate about building
+                scalable web applications and AI-powered solutions that solve
+                real-world problems. I enjoy transforming ideas into intuitive,
+                production-ready products by combining modern frontend
+                technologies, robust backend architecture, and efficient
+                database design.
+              </p>
+
+              <ul class="about-highlights">
+                <li>
+                  <svg
+                    class="check-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    aria-hidden="true"
+                  >
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  Developed full-stack applications with React, Node.js,
+                  Express.js, MongoDB, and PostgreSQL, focusing on clean
+                  architecture and RESTful APIs.
+                </li>
+                <li>
+                  <svg
+                    class="check-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    aria-hidden="true"
+                  >
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  Experienced in integrating AI services such as Google Gemini,
+                  implementing authentication, file uploads, geolocation,
+                  interactive maps, and responsive user interfaces.
+                </li>
+                <li>
+                  <svg
+                    class="check-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    aria-hidden="true"
+                  >
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  Strong foundation in Data Structures & Algorithms and
+                  continuously improving problem-solving skills through projects
+                  and coding challenges.
+                </li>
+                <li>
+                  <svg
+                    class="check-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    aria-hidden="true"
+                  >
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  Passionate about writing clean, maintainable code and
+                  continuously learning modern technologies to build impactful
+                  software.
+                </li>
+              </ul>
+
+              <p>
+                Currently seeking
+                <strong>Software Development Engineer (SDE)</strong>
+                internships and opportunities where I can contribute, learn from
+                experienced engineers, and grow as a full-stack developer.
+              </p>
+
+              <p>
+                Feel free to reach out at
+                <a href="mailto:krishnajha7033@gmail.com"
+                  >krishnajha7033@gmail.com</a
+                >
+                or explore my
+                <a
+                  href="Krishna Nandan Jha - Resume.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Resume</a
+                >.
+              </p>
+            </div>
+
+            <div class="about-image" aria-hidden="true">
+              <div class="about-card">
+                <div class="about-card-inner">
+                  <div class="stat-item">
+                    <span class="stat-number">3+</span>
+                    <span class="stat-label">Projects Deployed</span>
+                  </div>
+                  <div class="stat-item">
+                    <span class="stat-number">12+</span>
+                    <span class="stat-label">Technologies</span>
+                  </div>
+                  <div class="stat-item">
+                    <span class="stat-number">2+</span>
+                    <span class="stat-label">Years Coding</span>
+                  </div>
+                  <div class="stat-item">
+                    <span class="stat-number">6+</span>
+                    <span class="stat-label">Certifications</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section
+        id="projects"
+        class="section projects"
+        aria-labelledby="projects-title"
+      >
+        <div class="container">
+          <header class="section-header">
+            <h2 id="projects-title" class="section-title">Projects</h2>
+            <div class="section-divider" aria-hidden="true"></div>
+          </header>
+
+          <div class="projects-grid">
+            <!-- Project 1: Community Hero -->
+            <article class="project-card">
+              <div class="project-image-wrapper">
+                <img
+                  src="images/community-hero.png"
+                  alt="Community Hero - AI Civic Action Platform"
+                  class="project-image"
+                  loading="lazy"
+                />
+                <div class="project-overlay">
+                  <a
+                    href="https://community-hero-india.onrender.com"
+                    class="project-link-btn"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="View live project"
+                  >
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+                      ></path>
+                      <polyline points="15 3 21 3 21 9"></polyline>
+                      <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                    Live Demo
+                  </a>
+                  <a
+                    href="https://github.com/krishna-7033/Community-Hero-India"
+                    class="project-link-btn"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="View source code"
+                  >
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      aria-hidden="true"
+                    >
+                      <path d="M9 19c-4.3 1.3-4.3-2.2-6-2.7"></path>
+                      <path
+                        d="M15 21v-3.2c0-1.1.3-1.8-1.1-2.4 3.7-.4 7.6-1.8 7.6-8.1A6.2 6.2 0 0 0 18 3.8a5.8 5.8 0 0 0-.1-1.2c-.2-.7-1.1-1.1-1.7-.8A8.1 8.1 0 0 0 14 4.4c-.5-.3-1.2-.5-2-.5s-1.4.2-2 .5C9.8 3.9 8.8 3.3 8.2 3.8a5.8 5.8 0 0 0-.1 1.2 6.2 6.2 0 0 0-3.5 3.8c0 6.3 3.9 7.7 7.6 8.1-.8.6-1 1.4-1 2.4V21"
+                      ></path>
+                    </svg>
+                    Source Code
+                  </a>
+                </div>
+              </div>
+              <div class="project-content">
+                <h3 class="project-title">Community Hero — AI Civic Action</h3>
+                <div class="project-tech">
+                  <span class="tech-badge">React</span>
+                  <span class="tech-badge">Node.js</span>
+                  <span class="tech-badge">Express</span>
+                  <span class="tech-badge">MongoDB</span>
+                  <span class="tech-badge">OAuth 2.0</span>
+                  <span class="tech-badge">Google Gemini AI</span>
+                  <span class="tech-badge">Leaflet</span>
+                  <span class="tech-badge">Framer Motion</span>
+                </div>
+                <ul class="project-features">
+                  <li>Full-stack AI-powered civic issue reporting platform</li>
+                  <li>
+                    Google Gemini AI for automated categorization & severity
+                    assessment
+                  </li>
+                  <li>Secure REST APIs with role-based admin authorization</li>
+                  <li>
+                    Geolocation & interactive mapping with Leaflet &
+                    OpenStreetMap
+                  </li>
+                  <li>
+                    Image upload, AI analysis, GPS search, and AI assistant
+                  </li>
+                  <li>
+                    Responsive UI with React, Tailwind CSS, and Framer Motion
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Project 2: Pictura -->
+            <article class="project-card">
+              <div class="project-image-wrapper">
+                <img
+                  src="images/pictura.png"
+                  alt="Pictura - Social Media Web Platform"
+                  class="project-image"
+                  loading="lazy"
+                />
+                <div class="project-overlay">
+                  <a
+                    href="https://pictura-social.vercel.app"
+                    class="project-link-btn"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="View live project"
+                  >
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+                      ></path>
+                      <polyline points="15 3 21 3 21 9"></polyline>
+                      <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                    Live Demo
+                  </a>
+                  <a
+                    href="https://github.com/krishna-7033/Pictura-social"
+                    class="project-link-btn"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="View source code"
+                  >
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      aria-hidden="true"
+                    >
+                      <path d="M9 19c-4.3 1.3-4.3-2.2-6-2.7"></path>
+                      <path
+                        d="M15 21v-3.2c0-1.1.3-1.8-1.1-2.4 3.7-.4 7.6-1.8 7.6-8.1A6.2 6.2 0 0 0 18 3.8a5.8 5.8 0 0 0-.1-1.2c-.2-.7-1.1-1.1-1.7-.8A8.1 8.1 0 0 0 14 4.4c-.5-.3-1.2-.5-2-.5s-1.4.2-2 .5C9.8 3.9 8.8 3.3 8.2 3.8a5.8 5.8 0 0 0-.1 1.2 6.2 6.2 0 0 0-3.5 3.8c0 6.3 3.9 7.7 7.6 8.1-.8.6-1 1.4-1 2.4V21"
+                      ></path>
+                    </svg>
+                    Source Code
+                  </a>
+                </div>
+              </div>
+              <div class="project-content">
+                <h3 class="project-title">Pictura — Social Media Platform</h3>
+                <div class="project-tech">
+                  <span class="tech-badge">React</span>
+                  <span class="tech-badge">Node.js</span>
+                  <span class="tech-badge">Express</span>
+                  <span class="tech-badge">MongoDB</span>
+                  <span class="tech-badge">OAuth 2.0</span>
+                  <span class="tech-badge">HTML</span>
+                  <span class="tech-badge">CSS</span>
+                  <span class="tech-badge">JavaScript</span>
+                </div>
+                <ul class="project-features">
+                  <li>
+                    Full-stack social media platform with user accounts & posts
+                  </li>
+                  <li>
+                    Authentication, user profiles, and dynamic content rendering
+                  </li>
+                  <li>OAuth 2.0 integration for secure third-party sign-in</li>
+                  <li>
+                    MongoDB for efficient data storage (users, posts,
+                    interactions)
+                  </li>
+                  <li>Responsive UI focused on smooth user experience</li>
+                  <li>
+                    Deployed on cloud infrastructure for accessibility &
+                    scalability
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Project 3: Nischay Partners -->
+            <article class="project-card">
+              <div class="project-image-wrapper">
+                <img
+                  src="images/nischay.png"
+                  alt="Nischay Partners & Associates - CA Firm Website"
+                  class="project-image"
+                  loading="lazy"
+                />
+                <div class="project-overlay">
+                  <a
+                    href="https://nischaypartners.in"
+                    class="project-link-btn"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="View live project"
+                  >
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+                      ></path>
+                      <polyline points="15 3 21 3 21 9"></polyline>
+                      <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                    Live Demo
+                  </a>
+                </div>
+              </div>
+              <div class="project-content">
+                <h3 class="project-title">Nischay Partners & Associates</h3>
+                <div class="project-tech">
+                  <span class="tech-badge">Node.js</span>
+                  <span class="tech-badge">Express</span>
+                  <span class="tech-badge">HTML</span>
+                  <span class="tech-badge">CSS</span>
+                  <span class="tech-badge">JavaScript</span>
+                </div>
+                <ul class="project-features">
+                  <li>Responsive website for CA & business compliance firm</li>
+                  <li>Content management system for easy updates</li>
+                  <li>User-friendly interface with modern aesthetics</li>
+                  <li>Responsive design for smooth user experience</li>
+                  <li>Deployed on cloud infrastructure</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Project 4: Disaster Management (SIH) -->
+            <article class="project-card">
+              <div class="project-image-wrapper">
+                <img
+                  src="images/SIH_WEB.png"
+                  alt="Disaster Management Website - SIH Project"
+                  class="project-image"
+                  loading="lazy"
+                />
+                <div class="project-overlay">
+                  <a
+                    href="https://krishna-7033.github.io/Disaster-Ready-EDU-Smart-Disaster-Preparedness-Response-Education-System/"
+                    class="project-link-btn"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="View live project"
+                  >
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+                      ></path>
+                      <polyline points="15 3 21 3 21 9"></polyline>
+                      <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                    Live Demo
+                  </a>
+                  <a
+                    href="https://github.com/krishna-7033/Disaster-Ready-EDU-Smart-Disaster-Preparedness-Response-Education-System/"
+                    class="project-link-btn"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="View source code"
+                  >
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      aria-hidden="true"
+                    >
+                      <path d="M9 19c-4.3 1.3-4.3-2.2-6-2.7"></path>
+                      <path
+                        d="M15 21v-3.2c0-1.1.3-1.8-1.1-2.4 3.7-.4 7.6-1.8 7.6-8.1A6.2 6.2 0 0 0 18 3.8a5.8 5.8 0 0 0-.1-1.2c-.2-.7-1.1-1.1-1.7-.8A8.1 8.1 0 0 0 14 4.4c-.5-.3-1.2-.5-2-.5s-1.4.2-2 .5C9.8 3.9 8.8 3.3 8.2 3.8a5.8 5.8 0 0 0-.1 1.2 6.2 6.2 0 0 0-3.5 3.8c0 6.3 3.9 7.7 7.6 8.1-.8.6-1 1.4-1 2.4V21"
+                      ></path>
+                    </svg>
+                    Source Code
+                  </a>
+                </div>
+              </div>
+              <div class="project-content">
+                <h3 class="project-title">Disaster Management Website (SIH)</h3>
+                <div class="project-tech">
+                  <span class="tech-badge">HTML</span>
+                  <span class="tech-badge">CSS</span>
+                </div>
+                <ul class="project-features">
+                  <li>Web platform for disaster response & preparedness</li>
+                  <li>
+                    Emergency contacts, resource mapping, disaster guidelines
+                  </li>
+                  <li>UI design, safety tips pages, frontend structure</li>
+                  <li>Team collaboration during Smart India Hackathon 2025</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section
+        id="skills"
+        class="section skills"
+        aria-labelledby="skills-title"
+      >
+        <div class="container">
+          <header class="section-header">
+            <h2 id="skills-title" class="section-title">Skills</h2>
+            <div class="section-divider" aria-hidden="true"></div>
+          </header>
+
+          <!-- Languages -->
+          <div class="skills-category">
+            <h3 class="category-title">Languages</h3>
+            <div class="skills-grid">
+              <article class="skill-card">
+                <header class="skill-header">
+                  <h4 class="skill-name">C</h4>
+                  <span class="skill-level">Intermediate</span>
+                </header>
+                <div
+                  class="skill-progress"
+                  role="progressbar"
+                  aria-valuenow="75"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-label="C proficiency"
+                >
+                  <div class="skill-progress-bar" style="width: 75%"></div>
+                </div>
+                <p class="skill-desc">
+                  Data structures, algorithms, competitive programming
+                </p>
+              </article>
+              <article class="skill-card">
+                <header class="skill-header">
+                  <h4 class="skill-name">C++ (OOP)</h4>
+                  <span class="skill-level">Intermediate</span>
+                </header>
+                <div
+                  class="skill-progress"
+                  role="progressbar"
+                  aria-valuenow="75"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-label="C++ proficiency"
+                >
+                  <div class="skill-progress-bar" style="width: 75%"></div>
+                </div>
+                <p class="skill-desc">
+                  Object-oriented programming, design patterns
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Frontend -->
+          <div class="skills-category">
+            <h3 class="category-title">Frontend</h3>
+            <div class="skills-grid">
+              <article class="skill-card">
+                <header class="skill-header">
+                  <h4 class="skill-name">React</h4>
+                  <span class="skill-level">Intermediate</span>
+                </header>
+                <div
+                  class="skill-progress"
+                  role="progressbar"
+                  aria-valuenow="75"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-label="React proficiency"
+                >
+                  <div class="skill-progress-bar" style="width: 75%"></div>
+                </div>
+                <p class="skill-desc">
+                  Component architecture, state management, hooks
+                </p>
+              </article>
+              <article class="skill-card">
+                <header class="skill-header">
+                  <h4 class="skill-name">HTML</h4>
+                  <span class="skill-level">Expert</span>
+                </header>
+                <div
+                  class="skill-progress"
+                  role="progressbar"
+                  aria-valuenow="90"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-label="HTML proficiency"
+                >
+                  <div class="skill-progress-bar" style="width: 90%"></div>
+                </div>
+                <p class="skill-desc">Semantic markup, accessibility, forms</p>
+              </article>
+              <article class="skill-card">
+                <header class="skill-header">
+                  <h4 class="skill-name">CSS</h4>
+                  <span class="skill-level">Advanced</span>
+                </header>
+                <div
+                  class="skill-progress"
+                  role="progressbar"
+                  aria-valuenow="85"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-label="CSS proficiency"
+                >
+                  <div class="skill-progress-bar" style="width: 85%"></div>
+                </div>
+                <p class="skill-desc">
+                  Flexbox, Grid, animations, responsive design
+                </p>
+              </article>
+              <article class="skill-card">
+                <header class="skill-header">
+                  <h4 class="skill-name">JavaScript</h4>
+                  <span class="skill-level">Intermediate</span>
+                </header>
+                <div
+                  class="skill-progress"
+                  role="progressbar"
+                  aria-valuenow="70"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-label="JavaScript proficiency"
+                >
+                  <div class="skill-progress-bar" style="width: 70%"></div>
+                </div>
+                <p class="skill-desc">DOM manipulation, ES6+, async/await</p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Backend -->
+          <div class="skills-category">
+            <h3 class="category-title">Backend</h3>
+            <div class="skills-grid">
+              <article class="skill-card">
+                <header class="skill-header">
+                  <h4 class="skill-name">Node.js</h4>
+                  <span class="skill-level">Intermediate</span>
+                </header>
+                <div
+                  class="skill-progress"
+                  role="progressbar"
+                  aria-valuenow="75"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-label="Node.js proficiency"
+                >
+                  <div class="skill-progress-bar" style="width: 75%"></div>
+                </div>
+                <p class="skill-desc">
+                  Package management, environment config, runtime debugging
+                </p>
+              </article>
+              <article class="skill-card">
+                <header class="skill-header">
+                  <h4 class="skill-name">Express.js</h4>
+                  <span class="skill-level">Intermediate</span>
+                </header>
+                <div
+                  class="skill-progress"
+                  role="progressbar"
+                  aria-valuenow="75"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-label="Express.js proficiency"
+                >
+                  <div class="skill-progress-bar" style="width: 75%"></div>
+                </div>
+                <p class="skill-desc">
+                  API development, routing, middleware, backend debugging
+                </p>
+              </article>
+              <article class="skill-card">
+                <header class="skill-header">
+                  <h4 class="skill-name">MongoDB</h4>
+                  <span class="skill-level">Intermediate</span>
+                </header>
+                <div
+                  class="skill-progress"
+                  role="progressbar"
+                  aria-valuenow="75"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-label="MongoDB proficiency"
+                >
+                  <div class="skill-progress-bar" style="width: 75%"></div>
+                </div>
+                <p class="skill-desc">
+                  NoSQL collections, queries, database integration
+                </p>
+              </article>
+              <article class="skill-card">
+                <header class="skill-header">
+                  <h4 class="skill-name">EJS</h4>
+                  <span class="skill-level">Beginner</span>
+                </header>
+                <div
+                  class="skill-progress"
+                  role="progressbar"
+                  aria-valuenow="60"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-label="EJS proficiency"
+                >
+                  <div class="skill-progress-bar" style="width: 60%"></div>
+                </div>
+                <p class="skill-desc">
+                  EJS templates, dynamic server-side rendering
+                </p>
+              </article>
+              <article class="skill-card">
+                <header class="skill-header">
+                  <h4 class="skill-name">REST API</h4>
+                  <span class="skill-level">Beginner</span>
+                </header>
+                <div
+                  class="skill-progress"
+                  role="progressbar"
+                  aria-valuenow="60"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-label="REST API proficiency"
+                >
+                  <div class="skill-progress-bar" style="width: 60%"></div>
+                </div>
+                <p class="skill-desc">
+                  CRUD, authentication, HTTP methods, JSON, error handling
+                </p>
+              </article>
+              <article class="skill-card">
+                <header class="skill-header">
+                  <h4 class="skill-name">OAuth 2.0</h4>
+                  <span class="skill-level">Intermediate</span>
+                </header>
+                <div
+                  class="skill-progress"
+                  role="progressbar"
+                  aria-valuenow="75"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-label="OAuth 2.0 proficiency"
+                >
+                  <div class="skill-progress-bar" style="width: 75%"></div>
+                </div>
+                <p class="skill-desc">
+                  Secure sign-in flows, third-party auth, token-based access
+                </p>
+              </article>
+              <article class="skill-card">
+                <header class="skill-header">
+                  <h4 class="skill-name">PostgreSQL</h4>
+                  <span class="skill-level">Intermediate</span>
+                </header>
+                <div
+                  class="skill-progress"
+                  role="progressbar"
+                  aria-valuenow="75"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-label="PostgreSQL proficiency"
+                >
+                  <div class="skill-progress-bar" style="width: 75%"></div>
+                </div>
+                <p class="skill-desc">
+                  Relational DB design, schema modeling, migrations
+                </p>
+              </article>
+              <article class="skill-card">
+                <header class="skill-header">
+                  <h4 class="skill-name">SQL</h4>
+                  <span class="skill-level">Intermediate</span>
+                </header>
+                <div
+                  class="skill-progress"
+                  role="progressbar"
+                  aria-valuenow="75"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-label="SQL proficiency"
+                >
+                  <div class="skill-progress-bar" style="width: 75%"></div>
+                </div>
+                <p class="skill-desc">
+                  Queries, joins, transactions, indexing, normalization
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Certifications Section -->
+      <section
+        id="certifications"
+        class="section certifications"
+        aria-labelledby="certifications-title"
+      >
+        <div class="container">
+          <header class="section-header">
+            <h2 id="certifications-title" class="section-title">
+              Certifications
+            </h2>
+            <div class="section-divider" aria-hidden="true"></div>
+          </header>
+
+          <div class="certifications-grid">
+            <article class="cert-card">
+              <div class="cert-icon" aria-hidden="true">🎓</div>
+              <h3 class="cert-title">
+                The Complete Full-Stack Web Development Bootcamp
+              </h3>
+              <p class="cert-subtitle">Certificate of Completion • Udemy</p>
+              <p class="cert-desc">
+                Comprehensive full-stack bootcamp covering HTML, CSS,
+                JavaScript, React.js, Node.js, Express.js, MongoDB, REST APIs,
+                authentication, Git/GitHub, and deployment through hands-on
+                projects.
+              </p>
+              <a
+                href="https://www.udemy.com/certificate/UC-664fd187-7940-4fb8-8b03-a6f899e69171/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cert-link"
+                >View Certificate →</a
+              >
+            </article>
+
+            <article class="cert-card">
+              <div class="cert-icon" aria-hidden="true">🚀</div>
+              <h3 class="cert-title">
+                Vibe2Ship — India's Biggest Vibe Coding Hackathon
+              </h3>
+              <p class="cert-subtitle">Certificate of Participation</p>
+              <p class="cert-desc">
+                Solo hackathon organized by Coding Ninjas in collaboration with
+                Google for Developers, showcasing problem-solving, rapid
+                prototyping, and AI-assisted development skills.
+              </p>
+              <a
+                href="images/Vibe2ship.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cert-link"
+                >View Certificate →</a
+              >
+            </article>
+
+            <article class="cert-card">
+              <div class="cert-icon" aria-hidden="true">📜</div>
+              <h3 class="cert-title">Build with AI Agent Builder Camp</h3>
+              <p class="cert-subtitle">
+                Certificate of Participation • GeeksforGeeks × Google for
+                Developers
+              </p>
+              <p class="cert-desc">
+                Successfully completed the Build with AI Agent Builder Camp
+                organized by GeeksforGeeks in collaboration with Google for
+                Developers.
+              </p>
+              <a
+                href="https://media.geeksforgeeks.org/auth-certificates/1778437800/dcc4e357106d766cf3f929b4db4f3ac9.png"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cert-link"
+                >View Certificate →</a
+              >
+            </article>
+
+            <article class="cert-card">
+              <div class="cert-icon" aria-hidden="true">🏆</div>
+              <h3 class="cert-title">Smart India Hackathon 2025</h3>
+              <p class="cert-subtitle">
+                Certificate of Appreciation/Participation
+              </p>
+              <p class="cert-desc">
+                Recognition for innovative solutions and collaborative
+                problem-solving in a national hackathon.
+              </p>
+              <a
+                href="images/SIH.png"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cert-link"
+                >View Certificate →</a
+              >
+            </article>
+
+            <article class="cert-card">
+              <div class="cert-icon" aria-hidden="true">📜</div>
+              <h3 class="cert-title">C++ (OOP)</h3>
+              <p class="cert-subtitle">Certificate of Completion • Udemy</p>
+              <p class="cert-desc">
+                Comprehensive course covering object-oriented programming
+                concepts, design patterns, and advanced C++ features.
+              </p>
+              <a
+                href="https://www.udemy.com/certificate/UC-c1635910-d628-4738-b3bf-edd115af367b/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cert-link"
+                >View Certificate →</a
+              >
+            </article>
+
+            <article class="cert-card">
+              <div class="cert-icon" aria-hidden="true">📜</div>
+              <h3 class="cert-title">MongoDB Overview</h3>
+              <p class="cert-subtitle">Certificate of Completion • MongoDB</p>
+              <p class="cert-desc">
+                MongoDB's approach to schema design and data access, built-in
+                features for scalability, high availability, and operational
+                simplicity.
+              </p>
+              <a
+                href="images/mongoDB_overview.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cert-link"
+                >View Certificate →</a
+              >
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education Section -->
+      <section
+        id="education"
+        class="section education"
+        aria-labelledby="education-title"
+      >
+        <div class="container">
+          <header class="section-header">
+            <h2 id="education-title" class="section-title">Education</h2>
+            <div class="section-divider" aria-hidden="true"></div>
+          </header>
+
+          <div class="education-grid">
+            <article class="education-card">
+              <div class="edu-logo">
+                <img src="images/juit1.png" alt="JUIT Logo" loading="lazy" />
+              </div>
+              <div class="edu-content">
+                <h3 class="edu-title">
+                  Jaypee University of Information Technology
+                </h3>
+                <p class="edu-degree">B.Tech, Computer Science Engineering</p>
+                <p class="edu-duration">2025 – 2029</p>
+                <p class="edu-desc">
+                  Pursuing a comprehensive degree in Computer Science with focus
+                  on full-stack development, algorithms, and software
+                  engineering principles.
+                </p>
+                <a
+                  href="https://www.juit.ac.in/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="edu-link"
+                  >Visit University →</a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section
+        id="contact"
+        class="section contact"
+        aria-labelledby="contact-title"
+      >
+        <div class="container">
+          <header class="section-header">
+            <h2 id="contact-title" class="section-title">Contact</h2>
+            <div class="section-divider" aria-hidden="true"></div>
+          </header>
+
+          <div class="contact-grid">
+            <div class="contact-info">
+              <p class="contact-subtitle">
+                Get in touch before I write another line of code!
+              </p>
+              <p>
+                Have a project or want to collaborate? Send a message — I'll get
+                back as soon as I can.
+              </p>
+
+              <ul class="contact-links" role="list">
+                <li>
+                  <a
+                    href="mailto:krishnajha7033@gmail.com"
+                    class="contact-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span class="contact-link-icon" aria-hidden="true">
+                      <svg
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                      >
+                        <path
+                          d="M4 6h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1Z"
+                        ></path>
+                        <path d="m5 8 7 6 7-6"></path>
+                      </svg>
+                    </span>
+                    <span class="contact-link-label">Gmail</span>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://leetcode.com/u/krishnaNandanJha/"
+                    class="contact-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span class="contact-link-icon" aria-hidden="true">
+                      <svg
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                      >
+                        <path d="M8 5h8"></path>
+                        <path d="M7 9h10"></path>
+                        <path d="M9 13h6"></path>
+                        <path d="M10 17h4"></path>
+                        <path d="M12 3 4 7v10l8 4 8-4V7Z"></path>
+                      </svg>
+                    </span>
+                    <span class="contact-link-label">LeetCode</span>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://www.linkedin.com/in/krishna-nandan-jha/"
+                    class="contact-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span class="contact-link-icon" aria-hidden="true">
+                      <svg
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                      >
+                        <path
+                          d="M6 8a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"
+                        ></path>
+                        <path d="M5 10h2v8H5z"></path>
+                        <path
+                          d="M10 10h2v1.2h.1c.3-.6 1.1-1.3 2.3-1.3 2.5 0 3.9 1.6 3.9 3.9V18h-2v-7.1c0-1.7-.1-3.9-2.4-3.9-2.4 0-2.8 1.9-2.8 3.8V18h-2z"
+                        ></path>
+                      </svg>
+                    </span>
+                    <span class="contact-link-label">LinkedIn</span>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://github.com/krishna-7033"
+                    class="contact-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span class="contact-link-icon" aria-hidden="true">
+                      <svg
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                      >
+                        <path d="M9 19c-4.3 1.3-4.3-2.2-6-2.7"></path>
+                        <path
+                          d="M15 21v-3.2c0-1.1.3-1.8-1.1-2.4 3.7-.4 7.6-1.8 7.6-8.1A6.2 6.2 0 0 0 18 3.8a5.8 5.8 0 0 0-.1-1.2c-.2-.7-1.1-1.1-1.7-.8A8.1 8.1 0 0 0 14 4.4c-.5-.3-1.2-.5-2-.5s-1.4.2-2 .5C9.8 3.9 8.8 3.3 8.2 3.8a5.8 5.8 0 0 0-.1 1.2 6.2 6.2 0 0 0-3.5 3.8c0 6.3 3.9 7.7 7.6 8.1-.8.6-1 1.4-1 2.4V21"
+                        ></path>
+                      </svg>
+                    </span>
+                    <span class="contact-link-label">GitHub</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="contact-form-wrapper">
+              <form id="contact-form" class="contact-form" novalidate>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="cf-name" class="form-label"
+                      >Name
+                      <span class="required" aria-hidden="true">*</span></label
+                    >
+                    <input
+                      type="text"
+                      id="cf-name"
+                      name="name"
+                      class="form-control"
+                      required
+                      autocomplete="name"
+                    />
+                  </div>
+                  <div class="form-group">
+                    <label for="cf-email" class="form-label"
+                      >Email
+                      <span class="required" aria-hidden="true">*</span></label
+                    >
+                    <input
+                      type="email"
+                      id="cf-email"
+                      name="email"
+                      class="form-control"
+                      required
+                      autocomplete="email"
+                    />
+                    <small class="form-hint"
+                      >Temporary emails accepted — unless you want a reply
+                      🙂</small
+                    >
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="cf-subject" class="form-label">Subject</label>
+                  <input
+                    type="text"
+                    id="cf-subject"
+                    name="subject"
+                    class="form-control"
+                    autocomplete="off"
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="cf-message" class="form-label"
+                    >Message
+                    <span class="required" aria-hidden="true">*</span></label
+                  >
+                  <textarea
+                    id="cf-message"
+                    name="message"
+                    class="form-control"
+                    rows="5"
+                    required
+                  ></textarea>
+                </div>
+                <button
+                  type="submit"
+                  class="btn btn-primary btn-full"
+                  id="cf-submit"
+                >
+                  Send Message
+                </button>
+                <p id="cf-status" class="form-status" aria-live="polite"></p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer" class="footer" role="contentinfo">
+      <div class="container">
+        <div class="footer-content">
+          <p class="copyright">© 2026 Krishna Nandan Jha</p>
+          <ul class="footer-links" role="list">
+            <li>
+              <a
+                href="mailto:krishnajha7033@gmail.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Gmail</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://leetcode.com/u/krishnaNandanJha/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >LeetCode</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.linkedin.com/in/krishna-nandan-jha/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >LinkedIn</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://github.com/krishna-7033"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GitHub</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
     </footer>
-  </div>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
-    crossorigin="anonymous"></script>
-  <script>
-    const revealElements = document.querySelectorAll('.reveal-on-scroll');
 
-    const revealObserver = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-visible');
-          } else {
-            entry.target.classList.remove('is-visible');
-          }
-        });
-      },
-      { threshold: 0.15, rootMargin: '0px 0px -10% 0px' }
-    );
-
-    revealElements.forEach((element) => revealObserver.observe(element));
-
-    const contactForm = document.getElementById('contact-form');
-    if (contactForm) {
-      const submitBtn = document.getElementById('cf-submit');
-      contactForm.addEventListener('submit', function (e) {
-        e.preventDefault();
-        const name = document.getElementById('cf-name').value.trim();
-        const email = document.getElementById('cf-email').value.trim();
-        const subject = document.getElementById('cf-subject').value.trim() || 'Message from Portfolio';
-        const message = document.getElementById('cf-message').value.trim();
-        const status = document.getElementById('cf-status');
-
-        if (!name || !email || !subject) {
-          status.textContent = 'Please complete required fields.';
-          status.style.color = '#ff6b6b';
-          return;
-        }
-
-        // Prepare UI feedback
-        status.textContent = 'Preparing your message...';
-        status.style.color = 'var(--muted)';
-        if (submitBtn) {
-          submitBtn.disabled = true;
-          submitBtn.textContent = 'Opening...';
-        }
-
-        const bodyFull = `Name: ${name}\nEmail: ${email}\n\n${message}`;
-        const mailto = `mailto:krishnajha7033@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(bodyFull)}`;
-
-        // Open mail client (may not navigate away depending on client)
-        window.location.href = mailto;
-
-        // Show success-like message after attempted open
-        setTimeout(() => {
-          status.textContent = 'Email draft opened in your mail client — please press Send to complete.';
-          status.style.color = '#8af58a';
-          if (submitBtn) {
-            submitBtn.disabled = false;
-            submitBtn.textContent = 'Submit';
-          }
-        }, 800);
-      });
-    }
-  </script>
-</body>
-
+    <script src="script.js"></script>
+  </body>
 </html>
